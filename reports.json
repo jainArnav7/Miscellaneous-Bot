@@ -1,0 +1,103 @@
+{
+    "reports": [
+        {
+            "id": 1,
+            "reporter_id": 839630790207995914,
+            "reporter_name": "neonvortex_.",
+            "reported_id": 1444151210696511548,
+            "reported_name": "swasti0491",
+            "rule_number": "8",
+            "rule_text": "Rizz is fine, just don't make it too deep",
+            "details": "This is a test report!",
+            "has_evidence": true,
+            "timestamp": "2026-01-08T16:31:22.421705",
+            "message_id": 1458966328030531865,
+            "status": "deleted"
+        },
+        {
+            "id": 2,
+            "reporter_id": 839630790207995914,
+            "reporter_name": "neonvortex_.",
+            "reported_id": 1162765971115745310,
+            "reported_name": "iamagoodkid._87429",
+            "rule_number": "4",
+            "rule_text": "Take screenshots of rule violations",
+            "details": "TEST REPORT!",
+            "has_evidence": false,
+            "timestamp": "2026-01-08T17:27:45.765715",
+            "message_id": 1458980519244206225,
+            "status": "deleted"
+        },
+        {
+            "id": 3,
+            "reporter_id": 1335807126370517026,
+            "reporter_name": "brownie1228",
+            "reported_id": 839630790207995914,
+            "reported_name": "neonvortex_.",
+            "rule_number": "6",
+            "rule_text": "No chatting in reports channel",
+            "details": "idk this is for a test",
+            "has_evidence": false,
+            "timestamp": "2026-01-08T18:28:01.451319",
+            "message_id": 1458995686069768255,
+            "status": "strike_added"
+        },
+        {
+            "id": 4,
+            "reporter_id": 839630790207995914,
+            "reporter_name": "neonvortex_.",
+            "reported_id": 1162765971115745310,
+            "reported_name": "iamagoodkid._87429",
+            "rule_number": "12",
+            "rule_text": "Do not delete bot messages",
+            "details": "DELETED BOT MESSAGES \ud83e\udd13 \u261d\ufe0f",
+            "has_evidence": false,
+            "timestamp": "2026-01-09T17:28:29.987196",
+            "message_id": 1459343091570835631,
+            "status": "dismissed"
+        },
+        {
+            "id": 5,
+            "reporter_id": 1162765971115745310,
+            "reporter_name": "iamagoodkid._87429",
+            "reported_id": 839630790207995914,
+            "reported_name": "neonvortex_.",
+            "rule_number": "15",
+            "rule_text": "No Begging for roles/items/currency",
+            "details": "Begging for money",
+            "has_evidence": false,
+            "timestamp": "2026-01-09T17:29:31.427117",
+            "message_id": 1459343348975403028,
+            "status": "pending"
+        },
+        {
+            "id": 6,
+            "reporter_id": 839630790207995914,
+            "reporter_name": "neon_vortexx",
+            "reported_id": 1162765971115745310,
+            "reported_name": "iamagoodkid._87429",
+            "rule_number": "1",
+            "rule_text": "Don't delete other people's messages",
+            "details": "The bot stole aditis food stocks",
+            "has_evidence": false,
+            "timestamp": "2026-01-22T18:42:03.962937",
+            "message_id": 1464072653710168239,
+            "status": "pending"
+        },
+        {
+            "id": 7,
+            "reporter_id": 839630790207995914,
+            "reporter_name": "neon_vortexx",
+            "reported_id": 1335807126370517026,
+            "reported_name": "brownie1228",
+            "rule_number": "14",
+            "rule_text": "Keep content in the right channels",
+            "details": "SHE uploaded a video to <#1337247460791287902> instead of <#1394670753433260042> aka rule 5",
+            "has_evidence": true,
+            "timestamp": "2026-01-23T18:51:19.761944",
+            "message_id": 1464437370588758250,
+            "status": "pending"
+        }
+    ],
+    "next_id": 8
+}

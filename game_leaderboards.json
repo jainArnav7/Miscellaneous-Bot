@@ -1,0 +1,43 @@
+{
+    "wordle": [],
+    "hangman": [
+        {
+            "user_id": 839630790207995914,
+            "username": "neonvortex_.",
+            "score": 50
+        },
+        {
+            "user_id": 1444151210696511548,
+            "username": "swasti0491",
+            "score": 50
+        }
+    ],
+    "trivia": [
+        {
+            "user_id": 839630790207995914,
+            "username": "neonvortex_.",
+            "score": 9
+        },
+        {
+            "user_id": 1444151210696511548,
+            "username": "swasti0491",
+            "score": 5
+        },
+        {
+            "user_id": 1335807126370517026,
+            "username": "brownie1228",
+            "score": 5
+        },
+        {
+            "user_id": 1162765971115745310,
+            "username": "iamagoodkid._87429",
+            "score": 2
+        }
+    ],
+    "mathgame": [],
+    "memorygame": [],
+    "morse": [],
+    "guesstheflag": [],
+    "sequencerecall": [],
+    "convertunit": []
+}

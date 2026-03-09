@@ -1,0 +1,67 @@
+{
+    "servers": {
+        "1454617233073639507": {
+            "channel_id": 1454634461194092636,
+            "time": "05:00",
+            "enabled": true,
+            "qotd_enabled": true,
+            "fotd_enabled": true,
+            "user_submissions": true
+        },
+        "1337247460791287899": {
+            "channel_id": 1429591959525392384,
+            "time": "09:00",
+            "enabled": true,
+            "qotd_enabled": true,
+            "fotd_enabled": true,
+            "user_submissions": true
+        }
+    },
+    "used_questions": {
+        "1454617233073639507": [
+            68,
+            48,
+            72,
+            26
+        ],
+        "1337247460791287899": [
+            43
+        ]
+    },
+    "used_facts": {
+        "1454617233073639507": [
+            5,
+            18,
+            22,
+            3
+        ],
+        "1337247460791287899": [
+            2
+        ]
+    },
+    "user_submissions": {
+        "questions": [
+            {
+                "user_id": 839630790207995914,
+                "username": "neon_vortexx",
+                "content": "Rate Swasti on a scale of 1-10",
+                "timestamp": "2026-02-16T16:48:40.749115"
+            },
+            {
+                "user_id": 1335807126370517026,
+                "username": "brownie1228",
+                "content": "im testing but idk?",
+                "timestamp": "2026-02-16T16:49:17.405747"
+            }
+        ],
+        "facts": []
+    },
+    "flagged_content": [
+        {
+            "reporter_id": 839630790207995914,
+            "content": "SWASTI SHOULD GO TO JAIL FOR BEING THIS BEAUTIFUL",
+            "reason": "Arnav's cringe RIZZ \ud83e\udd2e",
+            "timestamp": "2026-02-16T16:45:10.291716"
+        }
+    ]
+}
